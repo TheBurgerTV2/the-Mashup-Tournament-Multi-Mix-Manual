@@ -703,7 +703,7 @@
   {"name": "[ VICTORY! DEAD TO ME ]", "requires": "|Dead to Me|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me"]},
   {"name": "[ RESULTS! DEAD TO ME ]", "requires": "|Dead to Me|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me"]},
   {"name": "headShot in the dark", "requires": "|Dead to Me| AND |Down To The Crust|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me", "Down To The Crust"]},
-  {"name": "D***... P💀!💥S, DANCE???", "requires": "|Dead to Me| AND |Piconjo|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me", "Piconjo"]},
+  {"name": "D***... P:skull:!:boom:S, DANCE???", "requires": "|Dead to Me| AND |Piconjo|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me", "Piconjo"]},
   {"name": "lr_raggastep (hd)", "requires": "|Dead to Me| AND |Stephane|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me", "Stephane"]},
   {"name": "CONSTRICTED BY DARKNESS", "requires": "|Dead to Me| AND |Down To The Crust|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Dead to Me", "Down To The Crust"]},
   {"name": "Dancing Wiv The Other Woman", "requires": "|Pumpkin Dance|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Pumpkin Dance"]},
