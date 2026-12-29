@@ -730,6 +730,8 @@
   {"name": "[ VICTORY! RHYTHM 'N' FACE ]", "requires": "|Rhythm 'N' Face|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Rhythm 'N' Face"]},
   {"name": "[ RESULTS! RHYTHM 'N' FACE ]", "requires": "|Rhythm 'N' Face|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Rhythm 'N' Face"]},
   {"name": "HOT TECHNIQUE EVENT", "requires": "|Rhythm 'N' Face| AND |M.C. & M.E.|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Rhythm 'N' Face", "M.C. & M.E."]},
+  {"name": "i don't want to let go...", "requires": "|Rhythm 'N' Face| AND |Giegue|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Rhythm 'N' Face", "Giegue"]},
+  {"name": "...so let's hold on.", "requires": "|Rhythm 'N' Face| AND |Giegue|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "Rhythm 'N' Face", "Giegue"]},
   {"name": "Console.WriteLine('I Think She's An Angel.')", "requires": "|theprincess|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "theprincess"]},
   {"name": "THIS WORLD IS LESS THAN US", "requires": "|theprincess| AND |THEDARK.exe|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "theprincess", "THEDARK.exe"]},
   {"name": "IMSAVED", "requires": "|theprincess| AND |THEDARK.exe|", "region": "[ LIGHTNING ROUND ]", "category": ["[ LIGHTNING ROUND ]", "theprincess", "THEDARK.exe"]},
