@@ -370,7 +370,7 @@
   {"name": "Running Away Where Our Souls Takes Us", "requires": "|Polka Dot|", "region": "CD Bonanza", "category": ["CD Bonanza", "Polka Dot"]},
   {"name": "The Day That I Will Never Forget", "requires": "|Polka Dot|", "region": "CD Bonanza", "category": ["CD Bonanza", "Polka Dot"]},
   {"name": "Monatophobe's Nightmare", "requires": "|Polka Dot| AND |Lizardi Garibaldi|", "region": "CD Bonanza", "category": ["CD Bonanza", "Polka Dot", "Lizardi Garibaldi"]},
-  {"name": "With Nobody To Believe In", "requires": "|Polka Dot| AND |Flyentologist|", "region": "CD Bonanza", "category": ["CD Bonanza", "Polka Dot", "Flyentologist"]},
+  {"name": "With Nobody To Believe In", "requires": "|Polka Dot| AND |The Flyentologist|", "region": "CD Bonanza", "category": ["CD Bonanza", "Polka Dot", "The Flyentologist"]},
   {"name": "Uncaged Beast", "requires": "|Jacket Niwatari|", "region": "CD Bonanza", "category": ["CD Bonanza", "Jacket Niwatari"]},
   {"name": "F.O.E. Lament", "requires": "|Jacket Niwatari| AND |The Flyentologist|", "region": "CD Bonanza", "category": ["CD Bonanza", "Jacket Niwatari", "The Flyentologist"]},
   {"name": "誰も来なかった", "requires": "|Jacket Niwatari|", "region": "CD Bonanza", "category": ["CD Bonanza", "Jacket Niwatari"]},
